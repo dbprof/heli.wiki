@@ -11,4 +11,4 @@
 * 1 х Тактовая кнопка - https://amperka.ru/product/button_for_boxes_17mm
 
 Схема подключения:
-![Схема подключения](https://github.com/heli/fibo-clock/blob/main/schema.png)
+![Схема подключения](https://github.com/dbprof/heli/blob/main/schema.jpg)
